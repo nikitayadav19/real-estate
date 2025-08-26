@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PropertyHub - Find Your Dream Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">
+                    <i class="fas fa-home"></i>
+                    <span>PropertyHub</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#" class="nav-link">Properties</a></li>
+                    <li><a href="#" class="nav-link">Blog</a></li>
+                    <li><a href="#" class="nav-link">Contact</a></li>
+                    <li><a href="#" class="nav-link">About Us</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <div class="auth-section" id="authSection">
+                    <a href="#" class="auth-link" id="authLink">Signup / Login</a>
+                </div>
+                <a href="#" class="add-listing-btn">Add Listing</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Perfect Home</h1>
+            <p>Discover the best properties in Mohali, Kharar, and Chandigarh</p>
+
+            <div class="search-container">
+                <div class="search-toggle">
+                    <button class="toggle-btn active" data-type="rent">Rent</button>
+                    <button class="toggle-btn" data-type="buy">Buy</button>
+                </div>
+
+                <div class="search-form">
+                    <div class="search-field">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <select id="location">
+                            <option value="">Select Location</option>
+                            <option value="mohali">Mohali</option>
+                            <option value="kharar">Kharar</option>
+                            <option value="chandigarh">Chandigarh</option>
+                        </select>
+                    </div>
+
+                    <div class="search-field">
+                        <i class="fas fa-building"></i>
+                        <select id="propertyType">
+                            <option value="">Property Type</option>
+                            <option value="residential">Residential</option>
+                            <option value="commercial">Commercial</option>
+                            <option value="studio">Studio Apartment</option>
+                            <option value="plot">Plot / Land</option>
+                        </select>
+                    </div>
+
+                    <div class="search-field">
+                        <i class="fas fa-rupee-sign"></i>
+                        <select id="priceRange">
+                            <option value="">Price Range</option>
+                            <option value="0-25">₹0 - ₹25 Lakh</option>
+                            <option value="25-50">₹25 - ₹50 Lakh</option>
+                            <option value="50-100">₹50 Lakh - ₹1 Crore</option>
+                            <option value="100+">₹1 Crore+</option>
+                        </select>
+                    </div>
+
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                        Search
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="featured-properties">
+        <div class="container">
+            <h2>Featured Properties</h2>
+            <div class="properties-grid">
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=250&fit=crop"
+                            alt="Property">
+                        <div class="property-badge">Featured</div>
+                    </div>
+                    <div class="property-info">
+                        <h3>₹85 Lakh</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Sector 70, Mohali</p>
+                        <p class="property-description">3 BHK Independent House with modern amenities</p>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=400&h=250&fit=crop"
+                            alt="Property">
+                        <div class="property-badge">New</div>
+                    </div>
+                    <div class="property-info">
+                        <h3>₹1.2 Crore</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Sector 22, Chandigarh</p>
+                        <p class="property-description">Luxury 4 BHK Villa with garden and parking</p>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&h=250&fit=crop"
+                            alt="Property">
+                        <div class="property-badge">New</div>
+                    </div>
+                    <div class="property-info">
+                        <h3>₹45 Lakh</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Phase 7, Kharar</p>
+                        <p class="property-description">2 BHK Apartment in gated community</p>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Types -->
+    <section class="property-types">
+        <div class="container">
+            <h2>Browse by Property Type</h2>
+            <div class="types-grid">
+                <div class="type-box">
+                    <i class="fas fa-home"></i>
+                    <h3>Residential</h3>
+                    <p>Houses & Apartments</p>
+                </div>
+                <div class="type-box">
+                    <i class="fas fa-building"></i>
+                    <h3>Commercial</h3>
+                    <p>Offices & Shops</p>
+                </div>
+                <div class="type-box">
+                    <i class="fas fa-bed"></i>
+                    <h3>Studio Apartment</h3>
+                    <p>Compact Living</p>
+                </div>
+                <div class="type-box">
+                    <i class="fas fa-map"></i>
+                    <h3>Plot / Land</h3>
+                    <p>Residential & Commercial</p>
+                </div>
+                <div class="type-box">
+                    <i class="fas fa-tree"></i>
+                    <h3>Villas</h3>
+                    <p>Luxury Living</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Projects -->
+    <section class="trending-projects">
+        <div class="container">
+            <h2>Trending Projects</h2>
+            <div class="projects-slider">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=300&h=200&fit=crop"
+                        alt="Project">
+                    <div class="project-info">
+                        <div class="project-badge trending">Trending</div>
+                        <h3>Green Valley Heights</h3>
+                        <p>Starting from ₹65 Lakh</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=300&h=200&fit=crop"
+                        alt="Project">
+                    <div class="project-info">
+                        <div class="project-badge new">New</div>
+                        <h3>Royal Residency</h3>
+                        <p>Starting from ₹95 Lakh</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=300&h=200&fit=crop"
+                        alt="Project">
+                    <div class="project-info">
+                        <div class="project-badge hot">Hot</div>
+                        <h3>City Center Plaza</h3>
+                        <p>Starting from ₹1.5 Crore</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="locations">
+        <div class="container">
+            <h2>Popular Locations</h2>
+            <div class="locations-grid">
+                <div class="location-card" data-location="mohali">
+                    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400&h=250&fit=crop"
+                        alt="Mohali">
+                    <div class="location-overlay">
+                        <h3>Mohali</h3>
+                        <p>250+ Properties</p>
+                    </div>
+                </div>
+                <div class="location-card" data-location="kharar">
+                    <img src="https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?w=400&h=250&fit=crop"
+                        alt="Kharar">
+                    <div class="location-overlay">
+                        <h3>Kharar</h3>
+                        <p>180+ Properties</p>
+                    </div>
+                </div>
+                <div class="location-card" data-location="chandigarh">
+                    <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?w=400&h=250&fit=crop"
+                        alt="Chandigarh">
+                    <div class="location-overlay">
+                        <h3>Chandigarh</h3>
+                        <p>320+ Properties</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Services -->
+    <section class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-university"></i>
+                    <h3>Home Loan</h3>
+                    <p>Get the best loan rates</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-search"></i>
+                    <h3>Home Inspection</h3>
+                    <p>Professional property inspection</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-gavel"></i>
+                    <h3>Legal Services</h3>
+                    <p>Complete legal assistance</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-compass"></i>
+                    <h3>Vastu</h3>
+                    <p>Vastu consultation services</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-drafting-compass"></i>
+                    <h3>Home Design</h3>
+                    <p>Interior & exterior design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Listing Banner -->
+    <section class="free-listing-banner">
+        <div class="container">
+            <div class="banner-content">
+                <h2>Post Your First Property for Free</h2>
+                <p>Join thousands of property owners and start earning today</p>
+                <button class="cta-btn">Add Listing Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By & Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Trusted By</h2>
+            <div class="partners-logos">
+                <div class="partner-logo">Partner 1</div>
+                <div class="partner-logo">Partner 2</div>
+                <div class="partner-logo">Partner 3</div>
+                <div class="partner-logo">Partner 4</div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"PropertyHub helped me find my dream home in Mohali. Excellent service!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face"
+                            alt="Customer">
+                        <div>
+                            <h4>Rajesh Kumar</h4>
+                            <span>Happy Customer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Great platform with genuine listings. Found my office space quickly."</p>
+                    </div>
+                    <div class="testimonial-author">
+                     <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=60&h=60&fit=crop&crop=face" alt="Customer">  <div>
+                            <h4>Priya Sharma</h4>
+                            <span>Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recently Visited -->
+    <section class="recently-visited">
+        <div class="container">
+            <h2>Recently Visited Properties</h2>
+            <div class="visited-carousel">
+                <div class="visited-card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=250&h=150&fit=crop"
+                        alt="Property">
+                    <h4>₹75 Lakh</h4>
+                    <p>Sector 68, Mohali</p>
+                </div>
+                <div class="visited-card">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=250&h=150&fit=crop"
+                        alt="Property">
+                    <h4>₹1.1 Crore</h4>
+                    <p>Sector 15, Chandigarh</p>
+                </div>
+                <div class="visited-card">
+                   <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=250&h=150&fit=crop" alt="Property">
+
+                    <h4>₹55 Lakh</h4>
+                    <p>Phase 6, Kharar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+        <div class="container">
+            <h2>Latest from Our Blog</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=300&h=200&fit=crop"
+                        alt="Blog">
+                    <div class="blog-content">
+                        <h3>Top 10 Tips for First-Time Home Buyers</h3>
+                        <p>Essential advice for making your first property purchase...</p>
+                        <button class="read-more-btn">Read More</button>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=300&h=200&fit=crop"
+                        alt="Blog">
+                    <div class="blog-content">
+                        <h3>Real Estate Market Trends in 2024</h3>
+                        <p>Analysis of current market conditions and future predictions...</p>
+                        <button class="read-more-btn">Read More</button>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=300&h=200&fit=crop"
+                        alt="Blog">
+                    <div class="blog-content">
+                        <h3>How to Increase Your Property Value</h3>
+                        <p>Simple renovations that can boost your home's worth...</p>
+                        <button class="read-more-btn">Read More</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-home"></i>
+                        <span>PropertyHub</span>
+                    </div>
+                    <p>Your trusted partner in finding the perfect property</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Properties</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                        <p><i class="fas fa-envelope"></i> info@propertyhub.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Sector 70, Mohali, Punjab</p>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get latest property updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 PropertyHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
